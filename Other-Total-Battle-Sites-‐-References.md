@@ -7,3 +7,5 @@ https://tb-wiki.com/index.php?title=Main_Page
 https://totalbattlehelper.com/
 
 https://totalcalculator.org/
+
+https://kaiculator.kaikaiju.com/
