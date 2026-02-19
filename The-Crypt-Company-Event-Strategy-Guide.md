@@ -19,7 +19,7 @@ Here are posted strategy types for Events as per guidance from The Crypt Company
      * 3RD - ALL REMAINING POINTS GO TO THE BOOK
 
 
-*** TIN MAN *** (Valid for Feb 19 2026 Event)
+**TIN MAN (Valid for Feb 19 2026 Event)**
 * WE WILL SUMMON THE GREAT TIN MAN AT 3 SPECIFIC TIMES.
 * ﻿﻿BE PREPARED TO SACRIFICE WAVES OF ARMIES, THEY WILL GET KILLED.
     * ﻿﻿STACK YOUR ARMIES WITH ALL TROOP TYPES
